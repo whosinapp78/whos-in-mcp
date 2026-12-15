@@ -1,6 +1,7 @@
 # Who's In — MCP Server & Open Tools
 
 [![mcptry](https://mcptry.com/badge/app.whos-in/whos-in)](https://mcptry.com/servers/app.whos-in/whos-in)
+[![Who's In MCP connector](https://glama.ai/mcp/connectors/app.whos-in/whos-in/badges/score.svg)](https://glama.ai/mcp/connectors/app.whos-in/whos-in)
 [![npm](https://img.shields.io/npm/v/event-ticket-fees)](https://www.npmjs.com/package/event-ticket-fees)
 [![PyPI](https://img.shields.io/pypi/v/event-ticket-fees)](https://pypi.org/project/event-ticket-fees/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
