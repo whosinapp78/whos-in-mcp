@@ -3,8 +3,13 @@
   "name": "app.whos-in/whos-in",
   "title": "Who's In",
   "description": "Search events, check RSVP availability, and read studio timetables and club plans on Who's In.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://whos-in.app",
+  "repository": {
+    "url": "https://github.com/whosinapp78/whos-in-mcp",
+    "source": "github",
+    "id": "1497641724"
+  },
   "icons": [
     {
       "src": "https://whos-in.app/icons/icon-512x512.png",
