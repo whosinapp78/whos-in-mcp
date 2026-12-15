@@ -1,0 +1,43 @@
+{
+  "name": "event-ticket-fees",
+  "version": "1.0.0",
+  "description": "Zero-dependency event ticketing platform fee calculator comparing Eventbrite, Luma, Meetup, Stripe, and Who's In.",
+  "keywords": [
+    "eventbrite",
+    "ticketing",
+    "event-fees",
+    "fee-calculator",
+    "stripe",
+    "rsvp",
+    "events",
+    "luma",
+    "meetup",
+    "whos-in"
+  ],
+  "homepage": "https://whos-in.app/tools/fee-calculator",
+  "license": "MIT",
+  "author": "Who's In <hello@whos-in.app> (https://whos-in.app)",
+  "type": "module",
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    }
+  },
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

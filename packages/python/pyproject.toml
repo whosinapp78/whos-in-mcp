@@ -1,0 +1,51 @@
+[build-system]
+requires = ["flit_core>=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "event-ticket-fees"
+version = "1.0.0"
+description = "Zero-dependency Python library for calculating and comparing event ticketing platform fees across Eventbrite, Luma, Meetup, Stripe, and Who's In."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Who's In", email = "hello@whos-in.app" },
+]
+keywords = [
+  "eventbrite",
+  "ticketing",
+  "event-fees",
+  "fee-calculator",
+  "stripe",
+  "rsvp",
+  "events",
+  "luma",
+  "meetup",
+  "whos-in",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://whos-in.app/tools/fee-calculator"
+Calculator = "https://whos-in.app/tools/fee-calculator"
+Documentation = "https://whos-in.app/help"
+"Who's In Events" = "https://whos-in.app/events"
+"Who's In Studio" = "https://whos-in.app/studio"
+"Who's In Clubs" = "https://whos-in.app/clubs"
+
+[tool.flit.module]
+name = "event_ticket_fees"
